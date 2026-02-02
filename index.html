@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioSphere 2 Explorer | Living Data Intelligence</title>
+    <link rel="stylesheet" href="biosphere-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated organic background -->
+    <div class="organic-background">
+        <canvas id="organism-canvas"></canvas>
+    </div>
+    <div class="bio-texture"></div>
+
+    <!-- Navigation -->
+    <nav class="bio-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-icon">🌍</span>
+                <span class="logo-text">BioSphere 2 Explorer</span>
+            </div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Overview</a>
+                <a href="#biomes" class="nav-link">Biomes</a>
+                <a href="#tech" class="nav-link">Technology</a>
+                <a href="#features" class="nav-link">Features</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="ecosystem-badge pulse-glow">
+                <span class="badge-icon">🔬</span>
+                <span>LIVING DATA INTELLIGENCE</span>
+            </div>
+            
+            <h1 class="hero-title">
+                Explore Earth's Ecosystems<br/>
+                Through <span class="nature-gradient">AI-Powered</span> Data
+            </h1>
+            
+            <p class="hero-subtitle">
+                Interactive multi-agent system bringing BioSphere 2's environmental data to life.<br/>
+                4 biome-specific AI agents • Real-time 3D simulation • RAG-powered insights
+            </p>
+
+            <div class="hero-stats">
+                <div class="stat-card bio-card grow">
+                    <div class="stat-icon">🤖</div>
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">AI Agents</div>
+                    <div class="stat-sublabel">Biome Specialists</div>
+                </div>
+                <div class="stat-card bio-card grow" style="animation-delay: 0.1s">
+                    <div class="stat-icon">🌿</div>
+                    <div class="stat-number">115K+</div>
+                    <div class="stat-label">Data Points</div>
+                    <div class="stat-sublabel">Environmental Records</div>
+                </div>
+                <div class="stat-card bio-card grow" style="animation-delay: 0.2s">
+                    <div class="stat-icon">🎨</div>
+                    <div class="stat-number">3D</div>
+                    <div class="stat-label">Visualization</div>
+                    <div class="stat-sublabel">Blender + Three.js</div>
+                </div>
+                <div class="stat-card bio-card grow" style="animation-delay: 0.3s">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-number">Real-time</div>
+                    <div class="stat-label">Interactions</div>
+                    <div class="stat-sublabel">Live Simulations</div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#biomes" class="btn btn-primary nature-glow">
+                    <span>Explore Biomes</span>
+                    <span class="btn-icon">→</span>
+                </a>
+                <a href="https://github.com/your-repo" class="btn btn-secondary bio-glass">
+                    <span class="btn-icon">⚡</span>
+                    <span>View Project</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="scroll-pulse">
+            <div class="pulse-ring"></div>
+            <div class="pulse-text">Scroll to explore</div>
+        </div>
+    </section>
+
+    <!-- Biomes Section -->
+    <section id="biomes" class="biomes-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title nature-gradient">Four Living Biomes</h2>
+                <p class="section-subtitle">Each with its own AI agent trained on real environmental data</p>
+            </div>
+
+            <div class="biomes-grid">
+                <div class="biome-card desert-card bio-card slide-up">
+                    <div class="biome-icon">🏜️</div>
+                    <div class="biome-glow desert-glow"></div>
+                    <h3 class="biome-title">Desert</h3>
+                    <p class="biome-description">Hot, arid environment with extreme temperature variability. AI monitors Temperature, Humidity, and CO₂ levels.</p>
+                    <div class="biome-stats">
+                        <div class="biome-stat">
+                            <span class="stat-label">Variables:</span>
+                            <span class="stat-value">3</span>
+                        </div>
+                        <div class="biome-stat">
+                            <span class="stat-label">Avg Temp:</span>
+                            <span class="stat-value">30°C</span>
+                        </div>
+                    </div>
+                    <div class="biome-badge">🤖 AI Agent Active</div>
+                </div>
+
+                <div class="biome-card rainforest-card bio-card slide-up" style="animation-delay: 0.1s">
+                    <div class="biome-icon">🌳</div>
+                    <div class="biome-glow rainforest-glow"></div>
+                    <h3 class="biome-title">Rainforest</h3>
+                    <p class="biome-description">Humid tropical environment with complex vertical stratification. Monitors 6 environmental variables across multiple zones.</p>
+                    <div class="biome-stats">
+                        <div class="biome-stat">
+                            <span class="stat-label">Variables:</span>
+                            <span class="stat-value">6</span>
+                        </div>
+                        <div class="biome-stat">
+                            <span class="stat-label">Humidity:</span>
+                            <span class="stat-value">85%</span>
+                        </div>
+                    </div>
+                    <div class="biome-badge">🤖 AI Agent Active</div>
+                </div>
+
+                <div class="biome-card ocean-card bio-card slide-up" style="animation-delay: 0.2s">
+                    <div class="biome-icon">🌊</div>
+                    <div class="biome-glow ocean-glow"></div>
+                    <h3 class="biome-title">Ocean</h3>
+                    <p class="biome-description">Saltwater coral reef ecosystem. Tracks pH, Temperature, Salinity, and Dissolved Oxygen for marine life.</p>
+                    <div class="biome-stats">
+                        <div class="biome-stat">
+                            <span class="stat-label">Variables:</span>
+                            <span class="stat-value">4</span>
+                        </div>
+                        <div class="biome-stat">
+                            <span class="stat-label">pH Level:</span>
+                            <span class="stat-value">8.2</span>
+                        </div>
+                    </div>
+                    <div class="biome-badge">🤖 AI Agent Active</div>
+                </div>
+
+                <div class="biome-card leo-card bio-card slide-up" style="animation-delay: 0.3s">
+                    <div class="biome-icon">🔬</div>
+                    <div class="biome-glow leo-glow"></div>
+                    <h3 class="biome-title">LEO-W</h3>
+                    <p class="biome-description">Landscape Evolution Observatory. Controlled environment studying landscape evolution with 7 monitored parameters.</p>
+                    <div class="biome-stats">
+                        <div class="biome-stat">
+                            <span class="stat-label">Variables:</span>
+                            <span class="stat-value">7</span>
+                        </div>
+                        <div class="biome-stat">
+                            <span class="stat-label">CO₂ PPM:</span>
+                            <span class="stat-value">400</span>
+                        </div>
+                    </div>
+                    <div class="biome-badge">🤖 AI Agent Active</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="tech" class="tech-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title nature-gradient">Advanced Technology Stack</h2>
+                <p class="section-subtitle">Cutting-edge AI and visualization technologies</p>
+            </div>
+
+            <div class="tech-categories">
+                <div class="tech-category bio-card">
+                    <h3 class="category-title">🧠 AI & ML</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-icon">🦙</span>
+                            <div class="tech-info">
+                                <strong>Llama 3.2 (3B)</strong>
+                                <p>Local language model for agent responses</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🔍</span>
+                            <div class="tech-info">
+                                <strong>FAISS Vector DB</strong>
+                                <p>Efficient similarity search for RAG</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🎨</span>
+                            <div class="tech-info">
+                                <strong>Stable Diffusion XL</strong>
+                                <p>AI-generated environmental visualizations</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">📊</span>
+                            <div class="tech-info">
+                                <strong>Sentence Transformers</strong>
+                                <p>Semantic embeddings for document retrieval</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category bio-card" style="animation-delay: 0.1s">
+                    <h3 class="category-title">🎨 Visualization</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-icon">🎭</span>
+                            <div class="tech-info">
+                                <strong>Three.js</strong>
+                                <p>WebGL 3D rendering engine</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🔷</span>
+                            <div class="tech-info">
+                                <strong>Blender Models</strong>
+                                <p>High-quality 3D environment models</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">📈</span>
+                            <div class="tech-info">
+                                <strong>Plotly</strong>
+                                <p>Interactive data visualizations</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🎬</span>
+                            <div class="tech-info">
+                                <strong>DRACO Compression</strong>
+                                <p>Optimized 3D mesh compression</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category bio-card" style="animation-delay: 0.2s">
+                    <h3 class="category-title">⚙️ Backend & Data</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-icon">⚡</span>
+                            <div class="tech-info">
+                                <strong>FastAPI</strong>
+                                <p>High-performance async API</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🐼</span>
+                            <div class="tech-info">
+                                <strong>Pandas</strong>
+                                <p>Environmental data processing</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🎯</span>
+                            <div class="tech-info">
+                                <strong>Streamlit</strong>
+                                <p>Interactive data exploration UI</p>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🔐</span>
+                            <div class="tech-info">
+                                <strong>Pydantic</strong>
+                                <p>Data validation & serialization</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title nature-gradient">Key Features</h2>
+                <p class="section-subtitle">What makes this project unique</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card bio-card pulse-subtle">
+                    <div class="feature-number">01</div>
+                    <div class="feature-icon">🤖</div>
+                    <h3>Multi-Agent AI System</h3>
+                    <p>Four specialized AI agents, each trained on specific biome data. Intelligent query routing automatically selects the right expert for your question.</p>
+                    <ul class="feature-list">
+                        <li>Biome-specific knowledge bases</li>
+                        <li>Conversation history tracking</li>
+                        <li>Contextual response generation</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card bio-card pulse-subtle" style="animation-delay: 0.1s">
+                    <div class="feature-number">02</div>
+                    <div class="feature-icon">🔍</div>
+                    <h3>RAG-Powered Retrieval</h3>
+                    <p>Advanced Retrieval-Augmented Generation using FAISS vector database and semantic search for accurate, data-backed responses.</p>
+                    <ul class="feature-list">
+                        <li>Real-time document retrieval</li>
+                        <li>Semantic similarity matching</li>
+                        <li>Grounded in actual data</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card bio-card pulse-subtle" style="animation-delay: 0.2s">
+                    <div class="feature-number">03</div>
+                    <div class="feature-icon">🎭</div>
+                    <h3>3D Environmental Simulation</h3>
+                    <p>Real-time 3D visualization of biomes with dynamic environmental controls. Adjust temperature, humidity, CO₂, and light to see instant visual feedback.</p>
+                    <ul class="feature-list">
+                        <li>Blender-modeled environments</li>
+                        <li>WebGL rendering with Three.js</li>
+                        <li>Interactive parameter controls</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card bio-card pulse-subtle" style="animation-delay: 0.3s">
+                    <div class="feature-number">04</div>
+                    <div class="feature-icon">📊</div>
+                    <h3>Smart Visualizations</h3>
+                    <p>AI suggests relevant visualizations based on your queries. Generates time series, distributions, and comparison charts automatically.</p>
+                    <ul class="feature-list">
+                        <li>Auto-generated chart suggestions</li>
+                        <li>Interactive Plotly graphs</li>
+                        <li>Multi-biome comparisons</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card bio-card pulse-subtle" style="animation-delay: 0.4s">
+                    <div class="feature-number">05</div>
+                    <div class="feature-icon">🎨</div>
+                    <h3>AI Image Generation</h3>
+                    <p>Stable Diffusion XL creates photorealistic visualizations of biome features on demand, enhancing understanding of complex environments.</p>
+                    <ul class="feature-list">
+                        <li>Context-aware image generation</li>
+                        <li>Scientifically accurate renderings</li>
+                        <li>Cached for performance</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card bio-card pulse-subtle" style="animation-delay: 0.5s">
+                    <div class="feature-number">06</div>
+                    <div class="feature-icon">🌍</div>
+                    <h3>Real BioSphere 2 Data</h3>
+                    <p>Authentic environmental monitoring data from the world's largest Earth science research facility with 115K+ data points.</p>
+                    <ul class="feature-list">
+                        <li>Real-time sensor readings</li>
+                        <li>Historical trend analysis</li>
+                        <li>Scientific accuracy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section class="architecture-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title nature-gradient">System Architecture</h2>
+                <p class="section-subtitle">How the pieces work together</p>
+            </div>
+
+            <div class="architecture-diagram bio-card">
+                <div class="arch-layer">
+                    <div class="layer-title">Frontend</div>
+                    <div class="layer-components">
+                        <div class="component">Streamlit UI</div>
+                        <div class="component">Three.js 3D</div>
+                        <div class="component">Plotly Charts</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer highlight-layer">
+                    <div class="layer-title">API Layer</div>
+                    <div class="layer-components">
+                        <div class="component glow-component">FastAPI</div>
+                        <div class="component">RESTful Endpoints</div>
+                        <div class="component">CORS Middleware</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer">
+                    <div class="layer-title">AI & Processing</div>
+                    <div class="layer-components">
+                        <div class="component">Agent System</div>
+                        <div class="component">RAG Pipeline</div>
+                        <div class="component">Image Generator</div>
+                        <div class="component">Visualizer</div>
+                    </div>
+                </div>
+                <div class="arch-arrow">↓</div>
+                <div class="arch-layer">
+                    <div class="layer-title">Data & Models</div>
+                    <div class="layer-components">
+                        <div class="component">FAISS Index</div>
+                        <div class="component">Llama 3.2</div>
+                        <div class="component">SDXL</div>
+                        <div class="component">BioSphere Data</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section">
+        <div class="container">
+            <div class="demo-content bio-card">
+                <h2 class="demo-title">See It In Action</h2>
+                <p class="demo-description">
+                    Experience the BioSphere 2 Explorer with interactive chat, real-time 3D visualization,
+                    and intelligent data insights across four unique ecosystems.
+                </p>
+                <div class="demo-features">
+                    <div class="demo-feature">
+                        <span class="demo-icon">💬</span>
+                        <span>Natural language queries</span>
+                    </div>
+                    <div class="demo-feature">
+                        <span class="demo-icon">🎮</span>
+                        <span>Interactive 3D controls</span>
+                    </div>
+                    <div class="demo-feature">
+                        <span class="demo-icon">📈</span>
+                        <span>Auto-generated visualizations</span>
+                    </div>
+                    <div class="demo-feature">
+                        <span class="demo-icon">🤖</span>
+                        <span>4 specialized AI agents</span>
+                    </div>
+                </div>
+                <div class="demo-buttons">
+                    <a href="https://github.com/your-repo" class="btn btn-primary nature-glow">
+                        <span class="btn-icon">⚡</span>
+                        <span>View on GitHub</span>
+                    </a>
+                    <a href="#" class="btn btn-secondary bio-glass">
+                        <span>📺</span>
+                        <span>Watch Demo</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🌍</span>
+                        <span class="logo-text">BioSphere 2 Explorer</span>
+                    </div>
+                    <p class="footer-tagline">Living Data Intelligence for Earth Science</p>
+                </div>
+                <div class="footer-right">
+                    <p>Made by Mohammed Sameer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="biosphere-script.js"></script>
+</body>
+</html>
